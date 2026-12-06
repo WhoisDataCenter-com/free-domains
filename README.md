@@ -1,4 +1,4 @@
-# Free-Domains-Database
+# Free Domains
 
 # Introduction
 
